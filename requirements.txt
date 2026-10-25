@@ -1,0 +1,5 @@
+numpy
+pandas
+scipy
+h5py
+neurokit2==0.2.12
