@@ -6,6 +6,10 @@ This repository is the official implementation of "Tabular foundation models for
 
 This repository has three requirements files, "requirements.txt" which will be enough to run the demo on creating median beats, "requirements-train_vae.txt" which is mostly there to document what libraries and their version were used for training VAEs, and "requirements-counterfactual.txt" which is for the counterfactual script. 
 
+To run "counterfactual_clbbb.py" you will need TabPFN-3 [Download checkpoint](https://huggingface.co/Prior-Labs/tabpfn_3/resolve/main/tabpfn-v3-classifier-v3_default.ckpt)
+
+and "MIMIC_VAE_seed0.pt" [Download checkpoint](https://github.com/OlleWernersson/Tabular-foundation-models-for-automatic-ECG-diagnostic-using-latent-representations/releases/latest/download/MIMIC_VAE_seed0.pt)
+
 ## Training
 
 This repository comes with one pretrained model "MIMIC_VAE_seed0.pt" which is one of the 30 VAEs used in the paper. 
