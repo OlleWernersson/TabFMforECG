@@ -1,0 +1,14 @@
+# Python 3.13.18
+
+torch==2.14.1
+tabpfn==10.3.0
+numpy==2.4.6
+pandas==2.2.3
+h5py==3.16.0
+pytorch-lightning==1.9.5
+torchmetrics==0.11.4
+matplotlib==3.10.0
+pillow==13.0.0
+
+# Install ECGxAI separately:
+# python -m pip install --no-deps ecgxai==0.1.1

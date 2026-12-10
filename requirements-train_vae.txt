@@ -1,0 +1,16 @@
+# Python 3.11.15
+
+
+torch==2.12.1
+numpy==2.4.6
+h5py==3.16.0
+tqdm==4.68.4
+pytorch-lightning==1.9.5
+torchmetrics==0.11.4
+scipy==1.17.1
+pandas==3.0.3
+scikit-learn==1.9.0
+
+# How it was installed:
+# python -m pip install -r requirements-train_vae.txt
+# python -m pip install --no-deps ecgxai==0.1.1
